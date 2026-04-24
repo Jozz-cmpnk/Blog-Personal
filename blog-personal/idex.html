@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧑‍💻Mi Blog Personal | Joseph.</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#presentacion">Inicio</a></li>
+            <li><a href="#biografia">Sobre Mí</a></li>
+            <li><a href="#favoritos">Favoritos</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#galeria">Galería</a></li>
+        </ul>
+    </nav>
+
+    <header id="presentacion" class="hero" data-aos="zoom-in">
+        <img src="assets/imgs/bebemateo.jpeg" alt="foto" class="foto-perfil">
+        
+        <h1>¡Hola! Soy <span class="destacado">Joseph.</span></h1>
+        <p class="frase-descriptiva">"Se ve que si le sabes🦝."</p>
+        
+        <div class="datos-personales">
+            <p><i class="fa-solid fa-cake-candles"></i> <strong>Cumple:</strong> 26 de Junio</p>
+            <p><i class="fa-solid fa-star"></i> <strong>Signo:</strong> Cancer</p>
+            <p><i class="fa-solid fa-calendar-day"></i> <strong>Edad:</strong>16 Años</p>
+            <p><i class="fa-solid fa-location-dot"></i> <strong>Origen:</strong> San Miguel Tenochtitlan</p>
+        </div>
+    </header>
+
+    <section id="biografia" class="contenedor" data-aos="fade-up">
+        <h2><i class="fa-solid fa-book-open"></i> Mi Historia</h2>
+        <p>llegue a extra 2 de inglés en el primer semestre de la prepa y eso me define como persona.</p>
+        <p>ya resucito el yeyo, vive el reggaeton mexa.</p>
+    </section>
+
+    <section id="favoritos" class="contenedor">
+        <h2 data-aos="fade-right"><i class="fa-solid fa-heart"></i> Mis Favoritos</h2>
+        
+        <div class="grid-tres-columnas">
+            <div class="tarjeta tarjeta-naranja" data-aos="flip-left" data-aos-delay="100">
+                <h3><i class="fa-solid fa-music"></i> Top Canciones</h3>
+                <ol class="lista-favoritos">
+                    <li>Viento</li>
+                    <li>La Obsesión</li>
+                    <li>Ramona Flowers</li>
+                    <li>Maldad</li>
+                    <li>Chichabeba</li>
+                </ol>
+            </div>
+
+            <div class="tarjeta tarjeta-cian" data-aos="flip-left" data-aos-delay="200">
+                <h3><i class="fa-solid fa-tv"></i> Series</h3>
+                <ul class="lista-favoritos">
+                    <li>El Increible Mundo De Gumball</li>
+                    <li>Coraje: El perro cobarde</li>
+                    <li>Smiling Friends</li>
+                </ul>
+            </div>
+
+            <div class="tarjeta tarjeta-naranja" data-aos="flip-left" data-aos-delay="300">
+                <h3><i class="fa-solid fa-film"></i> Películas</h3>
+                <ul class="lista-favoritos">
+                    <li>Scott Pilgrim vs The World</li>
+                    <li>Piratas del Caribe: El cofre de la muerte</li>
+                    <li>La leyenda de la Nahuala</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="grid-dos-columnas contenedor">
+        <section class="tarjeta tarjeta-cian" data-aos="fade-right">
+            <h3><i class="fa-solid fa-heart-pulse"></i> Intereses y Gustos</h3>
+            <ul class="lista-iconos">
+                <li><i class="fa-solid fa-gamepad"></i> Videojuegos </li>
+                <li><i class="fa-solid fa-music"></i> Música </li>
+                <li><i class="fa-solid fa-book"></i> Leer </li>
+            </ul>
+        </section>
+
+        <section class="tarjeta tarjeta-naranja" data-aos="fade-left">
+            <h3><i class="fa-solid fa-handshake"></i> Valores y Personalidad</h3>
+            <p style="color: var(--color-texto); line-height: 1.8;">Soy una persona algo introvertida.</p>
+        </section>
+    </div>
+
+    <section id="habilidades" class="contenedor" data-aos="zoom-in">
+        <h2><i class="fa-solid fa-star"></i> Mis Habilidades</h2>
+        <div class="grid-habilidades">
+            <div class="habilidad-item"><i class="fa-brands fa-html5 color-html"></i><span>HTML5</span></div>
+            <div class="habilidad-item"><i class="fa-brands fa-css3-alt color-css"></i><span>CSS3</span></div>
+            <div class="habilidad-item"><i class="fa-brands fa-js color-js"></i><span>JavaScript</span></div>
+            <div class="habilidad-item"><i class="fa-solid fa-basketball color-basquet"></i><span>Basquetbol</span></div>
+            <div class="habilidad-item"><i class="fa-solid fa-futbol color-futbol"></i><span>Fútbol</span></div>
+            <div class="habilidad-item"><i class="fa-solid fa-camera color-foto"></i><span>Fotografía</span></div>
+        </div>
+    </section>
+
+    <section id="galeria" class="contenedor" data-aos="fade-up">
+        <h2><i class="fa-solid fa-camera-retro"></i> Galería de Fotos</h2>
+        <div class="slider-css">
+            <div class="slide-track-css">
+                <div class="slide-css"><img src="assets/imgs/gatocaos.jpeg" alt="FCB"></div>
+                <div class="slide-css"><img src="assets/imgs/gatodino.jpeg" alt="gato"></div>
+                <div class="slide-css"><img src="assets/imgs/gatomar.jpeg" alt="img1"></div>
+                <div class="slide-css"><img src="assets/imgs/gatopizza.jpeg" alt="img2"></div>
+                <div class="slide-css"><img src="assets/imgs/pug.jpeg" alt="img3"></div>
+                <div class="slide-css"><img src="assets/imgs/bebemateo.jpeg" alt="img4"></div>
+                <div class="slide-css"><img src="assets/imgs/gatosurf.jpeg" alt="img5"></div>
+                <div class="slide-css"><img src="assets/imgs/pugromano.jpeg" alt="img6"></div>
+                <div class="slide-css"><img src="assets/imgs/gatocosmico.jpeg" alt="img7"></div>
+                <div class="slide-css"><img src="assets/imgs/crhist.jpeg" alt="no"></div>
+                
+                <div class="slide-css"><img src="assets/imgs/gatocaos.jpeg" alt="FCB"></div>
+                <div class="slide-css"><img src="assets/imgs/gatodino.jpeg" alt="gato"></div>
+                <div class="slide-css"><img src="assets/imgs/gatomar.jpeg" alt="img1"></div>
+                <div class="slide-css"><img src="assets/imgs/gatopizza.jpeg" alt="img2"></div>
+                <div class="slide-css"><img src="assets/imgs/pug.jpeg" alt="img3"></div>
+                <div class="slide-css"><img src="assets/imgs/bebemateo.jpeg" alt="img4"></div>
+                <div class="slide-css"><img src="assets/imgs/gatosurf.jpeg" alt="img5"></div>
+                <div class="slide-css"><img src="assets/imgs/pugromano.jpeg" alt="img6"></div>
+                <div class="slide-css"><img src="assets/imgs/gatocosmico.jpeg" alt="img7"></div>
+                <div class="slide-css"><img src="assets/imgs/crhist.jpeg" alt="no"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <h3>¡Contactame!</h3> <div class="redes">
+            <a href="https://www.facebook.com/pastel.jozz/" class="social-fb" title="Facebook"><i class="fa-brands fa-facebook fa-2x"></i></a> 
+            <a href="https://www.instagram.com/bxbby_jozz?igsh=bjQ4bDlydW5icXZi/" class="social-ig" title="Instagram"><i class="fa-brands fa-instagram fa-2x"></i></a> 
+            <a href="mailto:ramonrrxd@gmail.com" class="social-mail" title="Correo"><i class="fa-solid fa-envelope fa-2x"></i></a>
+        </div>
+        <p class="copyright">© 2026 Blog Personal</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
